@@ -1,1 +1,1 @@
-This is the description of my repo
+Practice branching and merging in Git
